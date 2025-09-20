@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Single Page</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'poppins', sans-serif;
+        }
+
+        .header {
+            height: 5rem;
+            padding: 0 200px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #4fff6c;
+        }
+
+        .header span h2 {
+            color: #286d34;
+            cursor: pointer;
+        }
+
+        .header ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        .header ul li a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 30px;
+        }
+
+        .header ul li a:hover {
+            color: #286d34;
+        }
+
+        .container {
+            margin: 50px 200px;
+            display: flex;
+        }
+
+        .container .right-box {
+            width: 50%;
+            border: 1px solid #286d34;
+            border-radius: 10px;
+        }
+
+        .container .right-box .main-image-box {
+            padding: 30px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container .right-box .main-image-box .main-image {
+            height: 390px;
+            width: auto;
+        }
+
+        .container .right-box .small-images {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 8px;
+        }
+        
+        .container .right-box .small-images .image-box {
+            margin: 0 8px 8px 0;
+            height: 100px;
+            width: 100px;
+            cursor: pointer;
+            border: 1px solid #286d34;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container .right-box .small-images .image-box .image {
+            height: 90%;
+            width: auto;
+        }
+
+        .container .details-box {
+            width: 50%;
+            padding-left: 50px;
+        }
+
+        .container .details-box h2 {
+            color: #286d34;
+        }
+
+        .container .details-box .inputs {
+            width: 100%;
+            justify-content: space-between;
+        }
+
+        .container .details-box .inputs tr td input {
+            height: 30px;
+        }
+
+        .container .details-box button {
+            border: none;
+            border-radius: 5px;
+            padding: 10px 15px;
+            background-color: #286d34;
+            color: #fff;
+            margin-top: 14px;
+            cursor: pointer;
+        }
+
+        .container .details-box button:hover {
+            color: #286d34;
+            background-color: #fff;
+            border: 1px solid #333;
+        }
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <span>
+            <h2>ECOMMERCE</h2>
+        </span>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </header>
+    <main class="container">
+        <section class="right-box">
+            <div class="main-image-box">
+                <img src="https://acdn.mitiendanube.com/stores/879/084/products/1-2401-luminaria-abajur-de-mesa-articulado-e27-preto-juliana-baczynski-lustres1-6f22998bcbc4d7ee2e16611872689195-1024-1024.webp" id="mainImage" class="main-image">
+            </div>
+            <div class="small-images">
+                <div class="image-box"><img src="https://acdn.mitiendanube.com/stores/879/084/products/1-2401-luminaria-abajur-de-mesa-articulado-e27-preto-juliana-baczynski-lustres1-6f22998bcbc4d7ee2e16611872689195-1024-1024.webp" class="image"></div>
+                <div class="image-box"><img src="https://acdn.mitiendanube.com/stores/879/084/products/3-luminaria-abajur-de-mesa-articulado-e27-preto-juliana-baczynski-lustres1-189d163ddd5b20861816611872700753-1024-1024.webp" class="image"></div>
+                <div class="image-box"><img src="https://acdn.mitiendanube.com/stores/879/084/products/4-luminaria-abajur-de-mesa-articulado-e27-preto-juliana-baczynski-lustres1-31e421b4e03bfedfa716611872703033-1024-1024.webp" class="image"></div>
+                <div class="image-box"><img src="https://acdn.mitiendanube.com/stores/879/084/products/5-luminaria-abajur-de-mesa-articulado-e27-preto-juliana-baczynski-lustres1-969e6d0259e8915dc416611872705112-1024-1024.webp" class="image"></div>
+            </div>
+        </section>
+        <aside class="details-box">
+            <h1>Here is the Single Product Name and Information</h1>
+            <p>Availablity (In Stock)</p>
+            <h2>$ 344.99</h2>
+            <table cellspacing="0" class="inputs">
+                <tr>
+                    <td>Quantity</td>
+                    <td><input type="number" id="first"></td>
+                </tr>
+                <tr>
+                    <td>Sub Total</td>
+                    <td><input type="number" id="second"></td>
+                </tr>
+                <tr>
+                    <td>Sales Tax 5.7%</td>
+                    <td><input type="number" id="third"></td>
+                </tr>
+                <tr>
+                    <td>Total</td>
+                    <td><input type="number" id="fourth"></td>
+                </tr>
+            </table>
+            <h4>Specifications</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil iure laudantium facilis et, sequi ratione! Vero quae odio nisi autem? Reprehenderit cupiditate perfer
+                endis debitis harum aliquam sit totam, veniam illum?
+            </p>
+            <button>Add to Cart</button>
+        </aside>
+    </main>
+
+    <script>
+        let mainImage = document.getElementById('mainImage')
+        let smallImage = document.getElementsByClassName('image')
+        smallImage[0].onclick = () => {
+            mainImage.src = smallImage[0].src;
+        }
+        smallImage[1].onclick = () => {
+            mainImage.src = smallImage[1].src;
+        }
+        smallImage[2].onclick = () => {
+            mainImage.src = smallImage[2].src;
+        }
+        smallImage[3].onclick = () => {
+            mainImage.src = smallImage[3].src;
+        };
+
+        function cart() {
+            var a,b,c,d;
+            a=document.getElementById('first').valeu;
+            b=a*344.99;
+            document.getElementById('second').valeu=b;
+            c=(b*5.7)/100;
+            document.getElementById('third').valeu=c;
+            d=b+c;
+            document.getElementById('fourth').valeu=d;
+        };
+        let ans = document.getElementById('first');
+        ans.addEventListener('keyup',cart);
+    </script>
+</body>
+</html>
